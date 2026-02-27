@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Проверка IMEI</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <div id="app">     
+        <div class="container">
+            <h1>Проверка контрольной суммы IMEI</h1>
+            
+            <div class="input-group">
+                <label for="imei">Введите IMEI (15 цифр):</label>
+                <input type="text" id="imei" placeholder="123456789012345" maxlength="15">
+                <div id="error" class="error"></div>
+            </div>
+            
+            <!--<button id="checkBtn" onclick="checkIMEI()">Проверить IMEI</button>-->
+            
+            <div id="result" class="result" style="display: none;"></div>
+        </div>
+    </div>
+
+</body>
+</html>
